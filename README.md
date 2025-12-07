@@ -17,6 +17,6 @@ JavaScript
 How to Run
 
 Clone the repository:
-git clone https://github.com/sakshi-majalatti/rock-paper-scissors.git
+(https://github.com/sakshimajalatti/Rock-Paper-Scissors.git)
 Open the project folder
 Launch the game by opening rps.html in your browser
